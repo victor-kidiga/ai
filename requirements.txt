@@ -1,0 +1,6 @@
+pytest
+watchdog
+pyttsx3
+SpeechRecognition
+python-dotenv
+chromadb
